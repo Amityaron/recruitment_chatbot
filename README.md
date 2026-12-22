@@ -297,8 +297,8 @@ Distributed under the MIT License. See `LICENSE` for more information.
 
 ## Contact
 
-**Lior Tomer** - [lior.tomer@yazamtech.com](mailto:lior.tomer@yazamtech.com)
-Project Link: [https://github.com/Lior176/recruitment_chatbot](https://github.com/Lior176/recruitment_chatbot)
+**Amit Yaron** - [sys332@gmail.com](mailto:sys332@gmail.com)
+
 
 ---
 <br></br>
